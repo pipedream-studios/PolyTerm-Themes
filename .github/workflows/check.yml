@@ -1,0 +1,50 @@
+name: Check themes
+
+# Pull requests come from anyone, so this uses pull_request, never pull_request_target: a run for a fork
+# gets a read-only token and no secrets. No path filter, because the check is required to merge, and a
+# skipped workflow would leave it waiting forever.
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Check themes
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      # Side by side, so that no file in a pull request (a Directory.Build.props, say) is picked up by the build.
+      - name: Get the themes
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          path: submission
+          persist-credentials: false
+
+      # A fixed commit, so that a change in PolyTerm can't fail someone's theme. Move it on by pull request.
+      - name: Get PolyTerm's theme checker
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          repository: pipedream-studios/PolyTerm
+          ref: 8b4eeca9047e4a2b00e620ba61827174e8aa0e98
+          path: polyterm
+          persist-credentials: false
+
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: Build the checker
+        working-directory: polyterm
+        run: dotnet build tools/ThemeCheck -c Release
+
+      - name: Check every theme
+        working-directory: polyterm
+        run: dotnet run --project tools/ThemeCheck -c Release --no-build -- ../submission/themes
