@@ -1,0 +1,107 @@
+{
+  "formatVersion": 1,
+  "id": "plum",
+  "name": "Plum",
+  "author": "PolyTerm contributors",
+  "license": "MIT",
+  "description": "Deep purple in Dark, pale lilac in Light, with outline icons.",
+  "icons": "lucide",
+  "variants": {
+    "dark": {
+      "colors": {
+        "Fluent.Accent": "#9A4FC0",
+        "Fluent.WindowBackground": "#241A2E",
+        "Fluent.PanelBackground": "#241A2E",
+        "Fluent.ChromeBackground": "#35264A",
+        "Fluent.Divider": "#5A4570",
+        "Fluent.TextMuted": "#CDBFDB",
+
+        "PolyTerm.Status.Danger.Background": "#40E0556A",
+        "PolyTerm.Status.Danger.Border": "#88E0556A",
+        "PolyTerm.Status.Danger.Text": "#FFB3BE",
+        "PolyTerm.Status.Warning.Background": "#33F0B45A",
+        "PolyTerm.Status.Warning.Border": "#88F0B45A",
+        "PolyTerm.Status.Warning.Text": "#F5C778",
+        "PolyTerm.Status.Success.Background": "#3363C98A",
+        "PolyTerm.Status.Success.Text": "#93DDAE",
+        "PolyTerm.Status.Success.Indicator": "#63C98A",
+        "PolyTerm.Status.Info.Background": "#339A7BE0",
+
+        "PolyTerm.Recording.Active": "#FF7285",
+        "PolyTerm.Recording.Paused": "#F5C778",
+
+        "PolyTerm.Broadcast.Background": "#4D3A63",
+        "PolyTerm.Broadcast.Label": "#FFD79A",
+
+        "PolyTerm.Toolbar.HoverBackground": "#4A3763",
+        "PolyTerm.Toolbar.Checked.Background": "#66B565D9",
+        "PolyTerm.Toolbar.Checked.Border": "#CF8FEA",
+
+        "PolyTerm.Button.Destructive.Background": "#B03048",
+        "PolyTerm.Button.Destructive.Foreground": "#FFFFFF",
+
+        "PolyTerm.Text.Disabled": "#8C7C9C",
+
+        "PolyTerm.TabColor.Red": "#FF8A98",
+        "PolyTerm.TabColor.Orange": "#F5A97A",
+        "PolyTerm.TabColor.Yellow": "#F0CF7A",
+        "PolyTerm.TabColor.Green": "#8FD6A4",
+        "PolyTerm.TabColor.Teal": "#7FD1CB",
+        "PolyTerm.TabColor.Blue": "#94B8F5",
+        "PolyTerm.TabColor.Purple": "#CDA3F0",
+        "PolyTerm.TabColor.Pink": "#F5A0D3"
+      },
+      "iconColors": {
+        "tree.folder": "#FFCC66"
+      }
+    },
+    "light": {
+      "colors": {
+        "Fluent.Accent": "#7B2FA0",
+        "Fluent.WindowBackground": "#FBF5FF",
+        "Fluent.PanelBackground": "#FBF5FF",
+        "Fluent.ChromeBackground": "#EBDDF5",
+        "Fluent.Divider": "#B79CCB",
+        "Fluent.TextMuted": "#5E4A6E",
+
+        "PolyTerm.Status.Danger.Background": "#26C62840",
+        "PolyTerm.Status.Danger.Border": "#88C62840",
+        "PolyTerm.Status.Danger.Text": "#9C1730",
+        "PolyTerm.Status.Warning.Background": "#33E09A20",
+        "PolyTerm.Status.Warning.Border": "#88E09A20",
+        "PolyTerm.Status.Warning.Text": "#744600",
+        "PolyTerm.Status.Success.Background": "#262E9B57",
+        "PolyTerm.Status.Success.Text": "#1C5C35",
+        "PolyTerm.Status.Success.Indicator": "#2E8B50",
+        "PolyTerm.Status.Info.Background": "#267B52C7",
+
+        "PolyTerm.Recording.Active": "#C62840",
+        "PolyTerm.Recording.Paused": "#8F5A00",
+
+        "PolyTerm.Broadcast.Background": "#267B2FA0",
+        "PolyTerm.Broadcast.Label": "#6A2090",
+
+        "PolyTerm.Toolbar.HoverBackground": "#267B2FA0",
+        "PolyTerm.Toolbar.Checked.Background": "#407B2FA0",
+        "PolyTerm.Toolbar.Checked.Border": "#7B2FA0",
+
+        "PolyTerm.Button.Destructive.Background": "#B0203A",
+        "PolyTerm.Button.Destructive.Foreground": "#FFFFFF",
+
+        "PolyTerm.Text.Disabled": "#9A8AA8",
+
+        "PolyTerm.TabColor.Red": "#B0203A",
+        "PolyTerm.TabColor.Orange": "#96450F",
+        "PolyTerm.TabColor.Yellow": "#735500",
+        "PolyTerm.TabColor.Green": "#23693D",
+        "PolyTerm.TabColor.Teal": "#0F6A66",
+        "PolyTerm.TabColor.Blue": "#2A58B0",
+        "PolyTerm.TabColor.Purple": "#7B2FA0",
+        "PolyTerm.TabColor.Pink": "#A82478"
+      },
+      "iconColors": {
+        "tree.folder": "#8F5A00"
+      }
+    }
+  }
+}
