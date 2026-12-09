@@ -15,7 +15,7 @@ of them in a later version, install it here.
 
 ## Installing a theme
 
-This needs a PolyTerm version newer than 1.2.0.
+This needs a PolyTerm v1.3.0 or later.
 
 1. In PolyTerm, choose **View → Theme → Manage Themes…** and open the **Browse** tab. It lists the themes
    in this repository.
