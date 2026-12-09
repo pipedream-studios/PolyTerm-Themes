@@ -11,11 +11,14 @@ PolyTerm's colours and icons together, for Dark, Light or both.
 
 This needs a PolyTerm version newer than 1.2.0.
 
-1. Download this repository (**Code → Download ZIP**) and unzip it.
-2. Zip the folder of the theme you want, such as `themes/plum`.
-3. In PolyTerm, choose **View → Theme → Manage Themes… → Import from Zip…** and pick that zip.
+1. In PolyTerm, choose **View → Theme → Manage Themes…** and open the **Browse** tab. It lists the themes
+   in this repository.
+2. Choose **Install** next to the theme you want, then **Use** to switch to it.
 
-Installing themes from here without leaving PolyTerm is planned.
+If a theme changes here after you installed it, the same tab offers **Update…**.
+
+On a computer that can't reach GitHub, zip the theme's folder, such as `themes/plum`, on one that can.
+Then bring the zip over and choose **Import from Zip…** in the same window.
 
 ## Adding your own
 
