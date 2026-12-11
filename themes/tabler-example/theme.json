@@ -1,0 +1,13 @@
+{
+  "formatVersion": 1,
+  "id": "tabler-example",
+  "name": "Tabler Example",
+  "author": "PolyTerm contributors",
+  "license": "MIT",
+  "description": "PolyTerm's own colours in Dark and Light, with a few Tabler SVG icons. An example to copy for a theme with image icons.",
+  "icons": "./icons.json",
+  "variants": {
+    "dark": {},
+    "light": {}
+  }
+}
