@@ -9,6 +9,7 @@ PolyTerm's colours and icons together, for Dark, Light or both.
 | [Plum](themes/plum) | Dark and Light | PolyTerm contributors |
 | [PolyTerm Outline](themes/polyterm-outline) | Dark and Light | PolyTerm contributors |
 | [Solarized Light](themes/solarized-light) | Light | PolyTerm contributors |
+| [Tabler Example](themes/tabler-example) | Dark and Light | PolyTerm contributors |
 
 Nord, PolyTerm Outline and Solarized Light were built into PolyTerm up to version 1.2.0. To keep using one
 of them in a later version, install it here.
@@ -23,6 +24,9 @@ This needs a PolyTerm v1.3.0 or later.
 
 If a theme changes here after you installed it, the same tab offers **Update…**.
 
+**Themes with image icons** (PNG or SVG files, such as Tabler Example) need a PolyTerm release that reads
+them. 1.3.0 and older don't: they give such a theme the default icons.
+
 On a computer that can't reach GitHub, zip the theme's folder, such as `themes/plum`, on one that can.
 Then bring the zip over and choose **Import from Zip…** in the same window.
 
@@ -33,4 +37,7 @@ for your pull request.
 
 ## Licence
 
-Everything here is under the [MIT licence](LICENSE).
+The [MIT licence](LICENSE) covers this repository's own files: this README, the contributing guide and the
+check. **Each theme is under its own licence,** in a `LICENSE.txt` in its folder, and PolyTerm shows the
+licence's name next to the theme. The licences accepted here are MIT, ISC, BSD-2-Clause, BSD-3-Clause,
+Apache-2.0, CC0-1.0 and CC-BY-4.0. See [CONTRIBUTING.md](CONTRIBUTING.md#licences).

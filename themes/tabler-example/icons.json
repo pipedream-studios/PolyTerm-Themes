@@ -1,0 +1,16 @@
+{
+  "formatVersion": 1,
+  "id": "tabler-example",
+  "name": "Tabler Example",
+  "icons": {
+    "protocol.ssh": { "image": "icons/terminal-2.svg" },
+    "protocol.rdp": { "image": "icons/device-desktop.svg" },
+    "protocol.vnc": { "image": "icons/screen-share.svg" },
+    "tree.adhoc": { "image": "icons/plug-connected.svg" },
+    "tree.folder": { "image": "icons/folder.svg" },
+    "sftp.folder": { "image": "icons/folder.svg" },
+    "sftp.file": { "image": "icons/file.svg" },
+    "vault.locked": { "image": "icons/lock.svg" },
+    "vault.unlocked": { "image": "icons/lock-open.svg" }
+  }
+}
