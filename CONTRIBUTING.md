@@ -9,6 +9,7 @@
 3. **Open a pull request** with your theme's folder and a row for it in the README's table. Add a
    screenshot of each variant to the pull request's text, not to the repository. If your theme has image
    icons, the screenshots should show them, on Dark and on Light.
+   Once it is merged, a workflow publishes it for PolyTerm's Browse tab, which takes a few minutes.
 
 The format is described in PolyTerm's
 [docs/themes.md](https://github.com/pipedream-studios/PolyTerm/blob/main/docs/themes.md) and
@@ -25,6 +26,7 @@ A check runs on every pull request, using PolyTerm's own theme loader. Your them
   contrast.
 - **No other files** in its folder than `theme.json`, `LICENSE.txt`, `icons.json` and the images in `icons/`.
   No links.
+- **A `theme.json`** of at most 32 KiB, as UTF-8 text without a byte order mark.
 
 Please also:
 

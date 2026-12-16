@@ -33,7 +33,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           repository: pipedream-studios/PolyTerm
-          ref: 61f5de6cff3b615e32e8b02b7790b1ca26ce5b7a
+          ref: 6ddf284ad98fc8efbae562f4dada0dbaa4eaa8d2
           path: polyterm
           persist-credentials: false
 
