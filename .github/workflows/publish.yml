@@ -1,0 +1,121 @@
+name: Publish themes
+
+# What PolyTerm's Browse tab reads (PolyTerm issue 628): an index of the themes and a zip for each, in a GitHub release
+# named for the commit. The newest release is the one at releases/latest/download/index.json.
+#
+# Only a push to main runs this, which is only ever a merged pull request, so nothing from a fork gets the write token.
+# The job that reads the themes (build) can't write, and the job that writes (publish) never reads one: it only
+# publishes the files the first job made.
+on:
+  push:
+    branches: [main]
+
+permissions: {}
+
+# One at a time and in order. A run that is waiting while another one finishes is replaced by a newer one, which is
+# fine: the newer one publishes everything the older one would have.
+concurrency:
+  group: publish-themes
+  cancel-in-progress: false
+
+env:
+  TAG: index-${{ github.sha }}
+
+jobs:
+  build:
+    name: Build the index
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      # Side by side, so that no file in a theme (a Directory.Build.props, say) is picked up by the build.
+      - name: Get the themes
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          path: submission
+          persist-credentials: false
+
+      # A fixed commit, as in check.yml, which has to be moved together with this one.
+      - name: Get PolyTerm's theme checker
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          repository: pipedream-studios/PolyTerm
+          ref: 6ddf284ad98fc8efbae562f4dada0dbaa4eaa8d2
+          path: polyterm
+          persist-credentials: false
+
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: Build the checker
+        working-directory: polyterm
+        run: dotnet build tools/ThemeCheck -c Release
+
+      - name: Check the themes and write the index and zips
+        working-directory: polyterm
+        run: >
+          dotnet run --project tools/ThemeCheck -c Release --no-build --
+          --publish "$RUNNER_TEMP/out" --tag "$TAG" ../submission/themes
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: themes-index
+          path: ${{ runner.temp }}/out
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    name: Publish the release
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          name: themes-index
+          path: out
+
+      # A merge that came after this one will publish the same themes and more, and it is the newest release that counts.
+      - name: Stop if main has moved on
+        id: head
+        run: |
+          head=$(gh api "repos/$GH_REPO/commits/main" --jq .sha)
+          if [ "$head" != "$GITHUB_SHA" ]; then
+            echo "main is at $head, not $GITHUB_SHA: leaving it to that commit's run."
+            echo "current=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "current=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Created as a draft with every file, and published last, so that nobody sees a release that is missing some.
+      - name: Publish
+        if: steps.head.outputs.current == 'true'
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            if [ "$(gh release view "$TAG" --json isDraft --jq .isDraft)" != "true" ]; then
+              echo "$TAG is already published."
+              exit 0
+            fi
+            gh release delete "$TAG" --yes --cleanup-tag
+          fi
+          gh release create "$TAG" out/* --draft --target "$GITHUB_SHA" \
+            --title "Themes at ${GITHUB_SHA::7}" \
+            --notes "The index and a zip for each theme, as of commit $GITHUB_SHA. PolyTerm's Browse tab reads index.json from the newest release."
+          gh release edit "$TAG" --draft=false --latest
+
+      # The newest ten stay, in case somebody's index is a little old when they fetch a theme.
+      - name: Delete old releases
+        if: steps.head.outputs.current == 'true'
+        run: |
+          gh release list --limit 200 --json tagName,createdAt \
+            --jq '[.[] | select(.tagName | startswith("index-"))] | sort_by(.createdAt) | reverse | .[10:] | .[].tagName' |
+          while read -r old; do
+            gh release delete "$old" --yes --cleanup-tag
+          done
