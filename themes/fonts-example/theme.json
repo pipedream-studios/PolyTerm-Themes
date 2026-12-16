@@ -1,0 +1,21 @@
+{
+  "formatVersion": 1,
+  "id": "fonts-example",
+  "name": "Fonts Example",
+  "author": "PolyTerm contributors",
+  "license": "MIT",
+  "description": "An example of a theme that sets the font: Georgia at size 15, with the default icons and a teal accent. A computer without Georgia keeps the default font and says so.",
+  "fonts": { "ui": { "family": "Georgia", "size": 15 } },
+  "variants": {
+    "dark": {
+      "colors": {
+        "Fluent.Accent": "#2A9D8F"
+      }
+    },
+    "light": {
+      "colors": {
+        "Fluent.Accent": "#1B7A6F"
+      }
+    }
+  }
+}
