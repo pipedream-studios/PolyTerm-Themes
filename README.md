@@ -5,6 +5,7 @@ PolyTerm's colours and icons together, for Dark, Light or both.
 
 | Theme | Variants | Author |
 |---|---|---|
+| [Fonts Example](themes/fonts-example) | Dark and Light | PolyTerm contributors |
 | [Nord](themes/nord) | Dark | PolyTerm contributors |
 | [Plum](themes/plum) | Dark and Light | PolyTerm contributors |
 | [PolyTerm Outline](themes/polyterm-outline) | Dark and Light | PolyTerm contributors |
