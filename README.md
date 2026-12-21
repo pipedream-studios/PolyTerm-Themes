@@ -8,6 +8,7 @@ PolyTerm's colours and icons together, for Dark, Light or both.
 | [Nord](themes/nord) | Dark | PolyTerm contributors |
 | [Plum](themes/plum) | Dark and Light | PolyTerm contributors |
 | [PolyTerm Outline](themes/polyterm-outline) | Dark and Light | PolyTerm contributors |
+| [Prism](themes/prism) | Dark and Light | PolyTerm contributors |
 | [Solarized Light](themes/solarized-light) | Light | PolyTerm contributors |
 
 Nord, PolyTerm Outline and Solarized Light were built into PolyTerm up to version 1.2.0. To keep using one
