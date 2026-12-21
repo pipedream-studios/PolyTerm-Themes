@@ -2,7 +2,8 @@
 
 1. **Make a folder:** `themes/<id>/`, with a `theme.json`, a `LICENSE.txt` and, only if your theme has its
    own icons, an `icons.json` and an `icons/` folder. [Plum](themes/plum/theme.json) is a complete example
-   of colours, and [Tabler Example](themes/tabler-example) of image icons.
+   of colours, and [Tabler Example](examples/tabler-example) of image icons. The
+   [examples](examples) aren't published to Browse: put your theme in `themes/`, not there.
 2. **Try it in PolyTerm:** zip the folder and import it with **View → Theme → Manage Themes… → Import from
    Zip…**. The window lists anything PolyTerm can't use. Importing again replaces the theme at once, so
    you can keep adjusting it.
@@ -68,7 +69,7 @@ that: it says what the author allows.
 
 - **`LICENSE.txt`** in the theme's folder holds the licence's text, as UTF-8 text of at most 64 KiB. For
   anything that isn't yours, such as icons from a pack, it also holds that pack's copyright notice and
-  licence, and says where the files came from. [Tabler Example's](themes/tabler-example/LICENSE.txt) is an
+  licence, and says where the files came from. [Tabler Example's](examples/tabler-example/LICENSE.txt) is an
   example.
 - **`"license"`** in `theme.json` names it as one or more of these SPDX identifiers: `MIT`, `ISC`,
   `BSD-2-Clause`, `BSD-3-Clause`, `Apache-2.0`, `CC0-1.0` and `CC-BY-4.0`. Join several with `AND` or `OR`,

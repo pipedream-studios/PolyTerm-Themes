@@ -48,3 +48,8 @@ jobs:
       - name: Check every theme
         working-directory: polyterm
         run: dotnet run --project tools/ThemeCheck -c Release --no-build -- ../submission/themes
+
+      # Separately, because the examples are never published and may repeat a name or ID of a theme.
+      - name: Check every example
+        working-directory: polyterm
+        run: dotnet run --project tools/ThemeCheck -c Release --no-build -- ../submission/examples

@@ -5,12 +5,10 @@ PolyTerm's colours and icons together, for Dark, Light or both.
 
 | Theme | Variants | Author |
 |---|---|---|
-| [Fonts Example](themes/fonts-example) | Dark and Light | PolyTerm contributors |
 | [Nord](themes/nord) | Dark | PolyTerm contributors |
 | [Plum](themes/plum) | Dark and Light | PolyTerm contributors |
 | [PolyTerm Outline](themes/polyterm-outline) | Dark and Light | PolyTerm contributors |
 | [Solarized Light](themes/solarized-light) | Light | PolyTerm contributors |
-| [Tabler Example](themes/tabler-example) | Dark and Light | PolyTerm contributors |
 
 Nord, PolyTerm Outline and Solarized Light were built into PolyTerm up to version 1.2.0. To keep using one
 of them in a later version, install it here.
@@ -25,11 +23,20 @@ This needs a PolyTerm v1.3.0 or later.
 
 If a theme changes here after you installed it, the same tab offers **Update…**.
 
-**Themes with image icons** (PNG or SVG files, such as Tabler Example) need a PolyTerm release that reads
-them. 1.3.0 and older don't: they give such a theme the default icons.
+**Themes with image icons** (PNG or SVG files, such as [Tabler Example](examples/tabler-example)) need a
+PolyTerm release that reads them. 1.3.0 and older don't: they give such a theme the default icons.
 
 On a computer that can't reach GitHub, zip the theme's folder, such as `themes/plum`, on one that can.
 Then bring the zip over and choose **Import from Zip…** in the same window.
+
+## Examples
+
+These show how to build a theme. They aren't in the Browse list: copy one as a starting point.
+
+| Example | Shows |
+|---|---|
+| [Fonts Example](examples/fonts-example) | A theme that sets the font |
+| [Tabler Example](examples/tabler-example) | A theme with SVG image icons |
 
 ## Adding your own
 
