@@ -1,0 +1,112 @@
+{
+  "formatVersion": 1,
+  "id": "prism",
+  "name": "Prism",
+  "author": "PolyTerm contributors",
+  "license": "MIT",
+  "description": "Deep indigo night in Dark, soft daylight in Light, with full-colour duotone icons and Inter at 13. Colours inspired by Tokyo Night and Catppuccin Latte; icons from Phosphor.",
+  "icons": "./icons.json",
+  "fonts": { "ui": { "family": "Inter", "size": 13 } },
+  "variants": {
+    "dark": {
+      "colors": {
+        "Fluent.Accent": "#5B7FE5",
+        "Fluent.WindowBackground": "#1A1B26",
+        "Fluent.PanelBackground": "#16161E",
+        "Fluent.ChromeBackground": "#222436",
+        "Fluent.Divider": "#33384F",
+        "Fluent.TextMuted": "#A9B1D6",
+
+        "PolyTerm.Status.Danger.Background": "#40F7768E",
+        "PolyTerm.Status.Danger.Border": "#88F7768E",
+        "PolyTerm.Status.Danger.Text": "#FFB4C2",
+        "PolyTerm.Status.Warning.Background": "#33E0AF68",
+        "PolyTerm.Status.Warning.Border": "#88E0AF68",
+        "PolyTerm.Status.Warning.Text": "#F2C98A",
+        "PolyTerm.Status.Success.Background": "#339ECE6A",
+        "PolyTerm.Status.Success.Text": "#B9E08F",
+        "PolyTerm.Status.Success.Indicator": "#9ECE6A",
+        "PolyTerm.Status.Info.Background": "#337AA2F7",
+
+        "PolyTerm.Recording.Active": "#F7768E",
+        "PolyTerm.Recording.Paused": "#E0AF68",
+
+        "PolyTerm.Broadcast.Background": "#3B3160",
+        "PolyTerm.Broadcast.Label": "#FFD08A",
+
+        "PolyTerm.Toolbar.HoverBackground": "#2F3452",
+        "PolyTerm.Toolbar.Checked.Background": "#665B7FE5",
+        "PolyTerm.Toolbar.Checked.Border": "#7AA2F7",
+
+        "PolyTerm.Button.Destructive.Background": "#C0354F",
+        "PolyTerm.Button.Destructive.Foreground": "#FFFFFF",
+
+        "PolyTerm.Text.Disabled": "#7A82AB",
+
+        "PolyTerm.TabColor.Red": "#F7768E",
+        "PolyTerm.TabColor.Orange": "#FF9E64",
+        "PolyTerm.TabColor.Yellow": "#E0AF68",
+        "PolyTerm.TabColor.Green": "#9ECE6A",
+        "PolyTerm.TabColor.Teal": "#73DACA",
+        "PolyTerm.TabColor.Blue": "#7AA2F7",
+        "PolyTerm.TabColor.Purple": "#BB9AF7",
+        "PolyTerm.TabColor.Pink": "#F7A1D6"
+      },
+      "iconColors": {
+        "action.recording.start": "#F7768E",
+        "action.recording.toggle": "#F7768E"
+      },
+      "suggestedTerminalScheme": "Prism Dark"
+    },
+    "light": {
+      "colors": {
+        "Fluent.Accent": "#1E66F5",
+        "Fluent.WindowBackground": "#EFF1F5",
+        "Fluent.PanelBackground": "#F8F9FB",
+        "Fluent.ChromeBackground": "#E3E6EE",
+        "Fluent.Divider": "#BCC0CC",
+        "Fluent.TextMuted": "#5C5F77",
+
+        "PolyTerm.Status.Danger.Background": "#26D20F39",
+        "PolyTerm.Status.Danger.Border": "#88D20F39",
+        "PolyTerm.Status.Danger.Text": "#A30D2F",
+        "PolyTerm.Status.Warning.Background": "#33DF8E1D",
+        "PolyTerm.Status.Warning.Border": "#88DF8E1D",
+        "PolyTerm.Status.Warning.Text": "#744600",
+        "PolyTerm.Status.Success.Background": "#2640A02B",
+        "PolyTerm.Status.Success.Text": "#24661A",
+        "PolyTerm.Status.Success.Indicator": "#40A02B",
+        "PolyTerm.Status.Info.Background": "#261E66F5",
+
+        "PolyTerm.Recording.Active": "#D20F39",
+        "PolyTerm.Recording.Paused": "#8F5A00",
+
+        "PolyTerm.Broadcast.Background": "#268839EF",
+        "PolyTerm.Broadcast.Label": "#5B23B0",
+
+        "PolyTerm.Toolbar.HoverBackground": "#1F1E66F5",
+        "PolyTerm.Toolbar.Checked.Background": "#331E66F5",
+        "PolyTerm.Toolbar.Checked.Border": "#1E66F5",
+
+        "PolyTerm.Button.Destructive.Background": "#C11034",
+        "PolyTerm.Button.Destructive.Foreground": "#FFFFFF",
+
+        "PolyTerm.Text.Disabled": "#8C8FA1",
+
+        "PolyTerm.TabColor.Red": "#B5112F",
+        "PolyTerm.TabColor.Orange": "#A8450A",
+        "PolyTerm.TabColor.Yellow": "#7A5900",
+        "PolyTerm.TabColor.Green": "#2D7020",
+        "PolyTerm.TabColor.Teal": "#0B6E73",
+        "PolyTerm.TabColor.Blue": "#1A55CC",
+        "PolyTerm.TabColor.Purple": "#7232C9",
+        "PolyTerm.TabColor.Pink": "#A8317A"
+      },
+      "iconColors": {
+        "action.recording.start": "#D20F39",
+        "action.recording.toggle": "#D20F39"
+      },
+      "suggestedTerminalScheme": "Prism Light"
+    }
+  }
+}
