@@ -33,7 +33,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           repository: pipedream-studios/PolyTerm
-          ref: 6ddf284ad98fc8efbae562f4dada0dbaa4eaa8d2
+          ref: 06344530702cff1e3ccac63eb5afe91d2aa9532c
           path: polyterm
           persist-credentials: false
 
@@ -45,9 +45,10 @@ jobs:
         working-directory: polyterm
         run: dotnet build tools/ThemeCheck -c Release
 
-      - name: Check every theme
+      # The terminal schemes with them: a theme may name one, and they share the size limit.
+      - name: Check every theme and terminal scheme
         working-directory: polyterm
-        run: dotnet run --project tools/ThemeCheck -c Release --no-build -- ../submission/themes
+        run: dotnet run --project tools/ThemeCheck -c Release --no-build -- --schemes ../submission/schemes ../submission/themes
 
       # Separately, because the examples are never published and may repeat a name or ID of a theme.
       - name: Check every example

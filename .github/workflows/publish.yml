@@ -41,7 +41,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           repository: pipedream-studios/PolyTerm
-          ref: 6ddf284ad98fc8efbae562f4dada0dbaa4eaa8d2
+          ref: 06344530702cff1e3ccac63eb5afe91d2aa9532c
           path: polyterm
           persist-credentials: false
 
@@ -53,10 +53,11 @@ jobs:
         working-directory: polyterm
         run: dotnet build tools/ThemeCheck -c Release
 
-      - name: Check the themes and write the index and zips
+      - name: Check the themes and terminal schemes and write the index and zips
         working-directory: polyterm
         run: >
           dotnet run --project tools/ThemeCheck -c Release --no-build --
+          --schemes ../submission/schemes
           --publish "$RUNNER_TEMP/out" --tag "$TAG" ../submission/themes
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7

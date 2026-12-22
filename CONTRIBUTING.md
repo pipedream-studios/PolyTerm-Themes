@@ -61,6 +61,34 @@ them: 1.3.0 and older give such a theme the default icons.
 - **PNG files must decode.** The check reads each one's structure and pixel data, so a file that was cut
   short or damaged fails here instead of showing a blank icon.
 
+## Terminal schemes
+
+A terminal scheme is its own item here, not part of a theme, so anyone can install it with any theme.
+
+1. **Make a folder:** `schemes/<id>/`, with a `scheme.json` and a `LICENSE.txt`, and nothing else.
+   [Prism Dark](schemes/prism-dark/scheme.json) is an example. The format is in PolyTerm's
+   [docs/themes.md](https://github.com/pipedream-studios/PolyTerm/blob/main/docs/themes.md#terminal-schemes).
+2. **Try it in PolyTerm:** zip the folder and import it with **Manage Themes… → Import from Zip…**. It appears
+   in **View → Terminal Appearance** and in the connection editor.
+3. **Open a pull request** with the folder, a row in the README's schemes table, and a screenshot of a terminal
+   in the scheme in the pull request's text.
+
+The check holds a scheme to these rules:
+
+- **An ID** like a theme's (1 to 64 of `a-z`, `0-9` and `-`), which is also the folder's name. It can't be a
+  theme's ID, because both are published as `<id>.zip`.
+- **A `name`** that no other scheme here and no built-in PolyTerm scheme has (such as Nord or Dracula),
+  an **`author`**, and a **licence**, as for themes ([below](#licences)).
+- **Every colour:** `foreground`, `background`, `cursor`, `selection` and 16 `ansi` colours, each written
+  `#RRGGBB`.
+- **Readable text:** the foreground on the background needs a contrast of at least 4.5:1. The 16 colours
+  aren't checked, but look at each on the background, especially yellow on a light one.
+- **A `scheme.json`** of at most 32 KiB, as UTF-8 text without a byte order mark.
+
+**A theme can name a scheme** as a variant's `suggestedTerminalScheme`: a built-in one, or one in `schemes/`,
+written exactly as its `name`. Installing the theme from Browse then installs the scheme too. The check fails
+a theme that names a scheme that is in neither place.
+
 ## Licences
 
 This repository's own files (the README, this guide and the check's workflow) are under the
@@ -86,4 +114,10 @@ This is optional, and needs git and the .NET 10 SDK:
 git clone https://github.com/pipedream-studios/PolyTerm.git
 cd PolyTerm
 dotnet run --project tools/ThemeCheck -- <path to your theme's folder>
+```
+
+For a terminal scheme, or a theme that names one in this repository, give the schemes folder too:
+
+```bash
+dotnet run --project tools/ThemeCheck -- --schemes <path to this repository>/schemes <path to this repository>/themes
 ```
