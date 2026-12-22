@@ -29,6 +29,21 @@ PolyTerm release that reads them. 1.3.0 and older don't: they give such a theme 
 On a computer that can't reach GitHub, zip the theme's folder, such as `themes/plum`, on one that can.
 Then bring the zip over and choose **Import from Zip…** in the same window.
 
+## Terminal schemes
+
+A terminal colour scheme sets a terminal's background, text, cursor and selection colours and its 16 ANSI
+colours. PolyTerm has 11 built in; these are extra.
+
+| Scheme | Author | Licence |
+|---|---|---|
+| [Prism Dark](schemes/prism-dark) | PolyTerm contributors | Apache-2.0 |
+| [Prism Light](schemes/prism-light) | PolyTerm contributors | MIT |
+
+**Installing one** needs a PolyTerm release that has terminal schemes (after 1.4.0). In **Manage Themes**,
+switch **Browse** to **Terminal schemes** and choose **Install**, or use **Get more…** next to the scheme
+list in **View → Terminal Appearance**. A theme that names one of these schemes installs it with the theme.
+Older PolyTerm versions don't list schemes, and keep listing the themes as before.
+
 ## Examples
 
 These show how to build a theme. They aren't in the Browse list: copy one as a starting point.

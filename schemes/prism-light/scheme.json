@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "prism-light",
+  "name": "Prism Light",
+  "author": "PolyTerm contributors",
+  "license": "MIT",
+  "description": "Day colours for Prism, from Catppuccin Latte's terminal palette.",
+  "colors": {
+    "foreground": "#4C4F69",
+    "background": "#EFF1F5",
+    "cursor": "#DC8A78",
+    "selection": "#ACB0BE",
+    "ansi": [
+      "#5C5F77", "#D20F39", "#40A02B", "#DF8E1D", "#1E66F5", "#EA76CB", "#179299", "#ACB0BE",
+      "#6C6F85", "#DE293E", "#49AF3D", "#EEA02D", "#456EFF", "#FE85D8", "#2D9FA8", "#BCC0CC"
+    ]
+  }
+}
