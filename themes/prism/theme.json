@@ -56,7 +56,7 @@
         "action.recording.start": "#F7768E",
         "action.recording.toggle": "#F7768E"
       },
-      "suggestedTerminalScheme": "One Half Dark"
+      "suggestedTerminalScheme": "Prism Dark"
     },
     "light": {
       "colors": {
@@ -106,7 +106,7 @@
         "action.recording.start": "#D20F39",
         "action.recording.toggle": "#D20F39"
       },
-      "suggestedTerminalScheme": "Tango Light"
+      "suggestedTerminalScheme": "Prism Light"
     }
   }
 }
