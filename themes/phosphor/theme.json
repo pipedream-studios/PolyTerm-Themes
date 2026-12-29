@@ -1,0 +1,111 @@
+{
+  "formatVersion": 1,
+  "id": "phosphor",
+  "name": "Phosphor",
+  "author": "PolyTerm contributors",
+  "license": "MIT",
+  "description": "1980s computing in two variants: green-phosphor CRT in Dark and warm beige-box hardware in Light, paired with colour-accented pixel-art icons.",
+  "icons": "./icons.json",
+  "variants": {
+    "dark": {
+      "colors": {
+        "Fluent.Accent": "#2ED46B",
+        "Fluent.WindowBackground": "#0F1611",
+        "Fluent.PanelBackground": "#131C15",
+        "Fluent.ChromeBackground": "#1A261D",
+        "Fluent.Divider": "#2E4433",
+        "Fluent.TextMuted": "#9BC2A2",
+
+        "PolyTerm.Status.Danger.Background": "#40F05252",
+        "PolyTerm.Status.Danger.Border": "#88F05252",
+        "PolyTerm.Status.Danger.Text": "#FFB0B0",
+        "PolyTerm.Status.Warning.Background": "#33FFB020",
+        "PolyTerm.Status.Warning.Border": "#88FFB020",
+        "PolyTerm.Status.Warning.Text": "#FFD37A",
+        "PolyTerm.Status.Success.Background": "#332ED46B",
+        "PolyTerm.Status.Success.Text": "#98F5B6",
+        "PolyTerm.Status.Success.Indicator": "#39E57B",
+        "PolyTerm.Status.Info.Background": "#3338D6E8",
+
+        "PolyTerm.Recording.Active": "#FF5C66",
+        "PolyTerm.Recording.Paused": "#FFB833",
+
+        "PolyTerm.Broadcast.Background": "#3D2C14",
+        "PolyTerm.Broadcast.Label": "#FFD37A",
+
+        "PolyTerm.Toolbar.HoverBackground": "#243628",
+        "PolyTerm.Toolbar.Checked.Background": "#552ED46B",
+        "PolyTerm.Toolbar.Checked.Border": "#48E884",
+
+        "PolyTerm.Button.Destructive.Background": "#C42E38",
+        "PolyTerm.Button.Destructive.Foreground": "#FFFFFF",
+
+        "PolyTerm.Text.Disabled": "#66806B",
+
+        "PolyTerm.TabColor.Red": "#FF6B74",
+        "PolyTerm.TabColor.Orange": "#FF9E44",
+        "PolyTerm.TabColor.Yellow": "#FFCA47",
+        "PolyTerm.TabColor.Green": "#4CE882",
+        "PolyTerm.TabColor.Teal": "#3EDAD8",
+        "PolyTerm.TabColor.Blue": "#6CB6FF",
+        "PolyTerm.TabColor.Purple": "#C291FF",
+        "PolyTerm.TabColor.Pink": "#FF7EC8"
+      },
+      "iconColors": {
+        "action.recording.start": "#FF5C66",
+        "action.recording.toggle": "#FF5C66"
+      },
+      "suggestedTerminalScheme": "Phosphor Dark"
+    },
+    "light": {
+      "colors": {
+        "Fluent.Accent": "#1D7A42",
+        "Fluent.WindowBackground": "#EFEAE0",
+        "Fluent.PanelBackground": "#F7F3EA",
+        "Fluent.ChromeBackground": "#E2DACB",
+        "Fluent.Divider": "#B8AE9A",
+        "Fluent.TextMuted": "#524D43",
+
+        "PolyTerm.Status.Danger.Background": "#26C42636",
+        "PolyTerm.Status.Danger.Border": "#88C42636",
+        "PolyTerm.Status.Danger.Text": "#941524",
+        "PolyTerm.Status.Warning.Background": "#33C87D0A",
+        "PolyTerm.Status.Warning.Border": "#88C87D0A",
+        "PolyTerm.Status.Warning.Text": "#6E4200",
+        "PolyTerm.Status.Success.Background": "#261D7A42",
+        "PolyTerm.Status.Success.Text": "#13592E",
+        "PolyTerm.Status.Success.Indicator": "#1D7A42",
+        "PolyTerm.Status.Info.Background": "#260E7488",
+
+        "PolyTerm.Recording.Active": "#C41E30",
+        "PolyTerm.Recording.Paused": "#8C5300",
+
+        "PolyTerm.Broadcast.Background": "#33C87D0A",
+        "PolyTerm.Broadcast.Label": "#6E4200",
+
+        "PolyTerm.Toolbar.HoverBackground": "#241D7A42",
+        "PolyTerm.Toolbar.Checked.Background": "#381D7A42",
+        "PolyTerm.Toolbar.Checked.Border": "#1D7A42",
+
+        "PolyTerm.Button.Destructive.Background": "#B51D2C",
+        "PolyTerm.Button.Destructive.Foreground": "#FFFFFF",
+
+        "PolyTerm.Text.Disabled": "#847D70",
+
+        "PolyTerm.TabColor.Red": "#A81C2A",
+        "PolyTerm.TabColor.Orange": "#9E4408",
+        "PolyTerm.TabColor.Yellow": "#755200",
+        "PolyTerm.TabColor.Green": "#166836",
+        "PolyTerm.TabColor.Teal": "#0B666B",
+        "PolyTerm.TabColor.Blue": "#1B4FA8",
+        "PolyTerm.TabColor.Purple": "#692EB0",
+        "PolyTerm.TabColor.Pink": "#9E246C"
+      },
+      "iconColors": {
+        "action.recording.start": "#C41E30",
+        "action.recording.toggle": "#C41E30"
+      },
+      "suggestedTerminalScheme": "Phosphor Light"
+    }
+  }
+}

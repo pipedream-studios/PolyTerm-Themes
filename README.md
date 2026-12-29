@@ -6,6 +6,7 @@ PolyTerm's colours and icons together, for Dark, Light or both.
 | Theme | Variants | Author |
 |---|---|---|
 | [Nord](themes/nord) | Dark | PolyTerm contributors |
+| [Phosphor](themes/phosphor) | Dark and Light | PolyTerm contributors |
 | [Plum](themes/plum) | Dark and Light | PolyTerm contributors |
 | [PolyTerm Outline](themes/polyterm-outline) | Dark and Light | PolyTerm contributors |
 | [Prism](themes/prism) | Dark and Light | PolyTerm contributors |
@@ -37,6 +38,8 @@ colours. PolyTerm has 11 built in; these are extra.
 
 | Scheme | Author | Licence |
 |---|---|---|
+| [Phosphor Dark](schemes/phosphor-dark) | PolyTerm contributors | MIT |
+| [Phosphor Light](schemes/phosphor-light) | PolyTerm contributors | MIT |
 | [Prism Dark](schemes/prism-dark) | PolyTerm contributors | Apache-2.0 |
 | [Prism Light](schemes/prism-light) | PolyTerm contributors | MIT |
 
