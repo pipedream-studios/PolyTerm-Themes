@@ -75,8 +75,23 @@
     "action.broadcast.toggle": {
       "image": "icons/megaphone.svg"
     },
+    "action.multiview.toggle": {
+      "image": "icons/squares-four.svg"
+    },
     "action.tab.close": {
       "image": "icons/x.svg"
+    },
+    "action.tab.moveLeft": {
+      "image": "icons/arrow-left.svg"
+    },
+    "action.tab.moveRight": {
+      "image": "icons/arrow-right.svg"
+    },
+    "action.tabGroup.moveLeft": {
+      "image": "icons/caret-double-left.svg"
+    },
+    "action.tabGroup.moveRight": {
+      "image": "icons/caret-double-right.svg"
     },
     "action.session.ctrlAltDelete": {
       "image": "icons/keyboard.svg"
@@ -102,6 +117,9 @@
     "action.terminal.copyOnSelect": {
       "image": "icons/clipboard-text.svg"
     },
+    "action.app.askBeforeQuitting": {
+      "image": "icons/hand-palm.svg"
+    },
     "action.vault.settings": {
       "image": "icons/key.svg"
     },
@@ -110,6 +128,15 @@
     },
     "action.help.logFolder": {
       "image": "icons/folder-open.svg"
+    },
+    "action.help.checkForUpdates": {
+      "image": "icons/cloud-arrow-down.svg"
+    },
+    "action.help.automaticUpdateChecks": {
+      "image": "icons/arrows-clockwise.svg"
+    },
+    "action.help.removeEveryoneCopy": {
+      "image": "icons/trash.svg"
     },
     "action.help.about": {
       "image": "icons/info.svg"
