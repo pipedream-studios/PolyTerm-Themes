@@ -1,0 +1,111 @@
+{
+  "formatVersion": 1,
+  "id": "c64",
+  "name": "C64",
+  "author": "PolyTerm contributors",
+  "license": "MIT",
+  "description": "Commodore 64 computing in two variants: classic VIC-II BASIC blue in Dark and GEOS desktop grey in Light, with original 16x16 pixel-art icons.",
+  "icons": "./icons.json",
+  "variants": {
+    "dark": {
+      "colors": {
+        "Fluent.Accent": "#706DEB",
+        "Fluent.WindowBackground": "#242178",
+        "Fluent.PanelBackground": "#1D1B63",
+        "Fluent.ChromeBackground": "#322F99",
+        "Fluent.Divider": "#5A57C7",
+        "Fluent.TextMuted": "#C2C0FF",
+
+        "PolyTerm.Status.Danger.Background": "#44C46C71",
+        "PolyTerm.Status.Danger.Border": "#99E57E83",
+        "PolyTerm.Status.Danger.Text": "#FFB8BC",
+        "PolyTerm.Status.Warning.Background": "#33EDF171",
+        "PolyTerm.Status.Warning.Border": "#88EDF171",
+        "PolyTerm.Status.Warning.Text": "#F4F794",
+        "PolyTerm.Status.Success.Background": "#3356AC4D",
+        "PolyTerm.Status.Success.Text": "#B4FFAB",
+        "PolyTerm.Status.Success.Indicator": "#A9FF9F",
+        "PolyTerm.Status.Info.Background": "#3375CEC8",
+
+        "PolyTerm.Recording.Active": "#FF7A82",
+        "PolyTerm.Recording.Paused": "#EDF171",
+
+        "PolyTerm.Broadcast.Background": "#4D3382",
+        "PolyTerm.Broadcast.Label": "#EDF171",
+
+        "PolyTerm.Toolbar.HoverBackground": "#4340B5",
+        "PolyTerm.Toolbar.Checked.Background": "#66706DEB",
+        "PolyTerm.Toolbar.Checked.Border": "#A09EFF",
+
+        "PolyTerm.Button.Destructive.Background": "#A62E36",
+        "PolyTerm.Button.Destructive.Foreground": "#FFFFFF",
+
+        "PolyTerm.Text.Disabled": "#7B79B8",
+
+        "PolyTerm.TabColor.Red": "#FF9AA0",
+        "PolyTerm.TabColor.Orange": "#FFB67A",
+        "PolyTerm.TabColor.Yellow": "#EDF171",
+        "PolyTerm.TabColor.Green": "#A9FF9F",
+        "PolyTerm.TabColor.Teal": "#75CEC8",
+        "PolyTerm.TabColor.Blue": "#ADABFF",
+        "PolyTerm.TabColor.Purple": "#E2A6F2",
+        "PolyTerm.TabColor.Pink": "#FFA1D8"
+      },
+      "iconColors": {
+        "action.recording.start": "#FF8088",
+        "action.recording.toggle": "#FF8088"
+      },
+      "suggestedTerminalScheme": "C64 Dark"
+    },
+    "light": {
+      "colors": {
+        "Fluent.Accent": "#2E2C9B",
+        "Fluent.WindowBackground": "#E6E6E2",
+        "Fluent.PanelBackground": "#F6F6F3",
+        "Fluent.ChromeBackground": "#D6D6D0",
+        "Fluent.Divider": "#96969C",
+        "Fluent.TextMuted": "#454556",
+
+        "PolyTerm.Status.Danger.Background": "#26813338",
+        "PolyTerm.Status.Danger.Border": "#88813338",
+        "PolyTerm.Status.Danger.Text": "#811D24",
+        "PolyTerm.Status.Warning.Background": "#338E5029",
+        "PolyTerm.Status.Warning.Border": "#888E5029",
+        "PolyTerm.Status.Warning.Text": "#663900",
+        "PolyTerm.Status.Success.Background": "#2656AC4D",
+        "PolyTerm.Status.Success.Text": "#1C5C18",
+        "PolyTerm.Status.Success.Indicator": "#2E7D28",
+        "PolyTerm.Status.Info.Background": "#262E2C9B",
+
+        "PolyTerm.Recording.Active": "#B3242E",
+        "PolyTerm.Recording.Paused": "#7A4800",
+
+        "PolyTerm.Broadcast.Background": "#262E2C9B",
+        "PolyTerm.Broadcast.Label": "#2E2C9B",
+
+        "PolyTerm.Toolbar.HoverBackground": "#222E2C9B",
+        "PolyTerm.Toolbar.Checked.Background": "#382E2C9B",
+        "PolyTerm.Toolbar.Checked.Border": "#2E2C9B",
+
+        "PolyTerm.Button.Destructive.Background": "#9E242D",
+        "PolyTerm.Button.Destructive.Foreground": "#FFFFFF",
+
+        "PolyTerm.Text.Disabled": "#7A7A82",
+
+        "PolyTerm.TabColor.Red": "#94222A",
+        "PolyTerm.TabColor.Orange": "#8C4212",
+        "PolyTerm.TabColor.Yellow": "#6B4E00",
+        "PolyTerm.TabColor.Green": "#1F661B",
+        "PolyTerm.TabColor.Teal": "#12635E",
+        "PolyTerm.TabColor.Blue": "#2E2C9B",
+        "PolyTerm.TabColor.Purple": "#70287D",
+        "PolyTerm.TabColor.Pink": "#96246E"
+      },
+      "iconColors": {
+        "action.recording.start": "#B3242E",
+        "action.recording.toggle": "#B3242E"
+      },
+      "suggestedTerminalScheme": "C64 Light"
+    }
+  }
+}

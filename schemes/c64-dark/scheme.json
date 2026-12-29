@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "c64-dark",
+  "name": "C64 Dark",
+  "author": "PolyTerm contributors",
+  "license": "MIT",
+  "description": "Commodore 64 BASIC screen palette for C64 Dark, with deep VIC-II blue background, luminous light-blue text and a Colodore-inspired 16-colour ANSI palette.",
+  "colors": {
+    "foreground": "#AEACFF",
+    "background": "#242278",
+    "cursor": "#AEACFF",
+    "selection": "#4845B8",
+    "ansi": [
+      "#000000", "#E06C72", "#56AC4D", "#D6A146", "#7875F5", "#BC6CC7", "#75CEC8", "#B2B2B2",
+      "#8A88B8", "#F08A90", "#A9FF9F", "#EDF171", "#9C9AFF", "#DF96EB", "#A3F0EA", "#FFFFFF"
+    ]
+  }
+}

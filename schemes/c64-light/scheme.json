@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "c64-light",
+  "name": "C64 Light",
+  "author": "PolyTerm contributors",
+  "license": "MIT",
+  "description": "GEOS desktop terminal palette for C64 Light, with crisp light-grey paper background, dark ink, C64 blue cursor and high-contrast VIC-II ANSI colours.",
+  "colors": {
+    "foreground": "#1A1A26",
+    "background": "#F4F4F0",
+    "cursor": "#2E2C9B",
+    "selection": "#C8C7F0",
+    "ansi": [
+      "#1A1A26", "#992930", "#267322", "#805300", "#2E2C9B", "#7A2E85", "#177570", "#6B6B76",
+      "#4A4A54", "#C43B44", "#348F2E", "#A36B00", "#4A47C7", "#9A3DA8", "#1E948E", "#363644"
+    ]
+  }
+}
