@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "phosphor-light",
+  "name": "Phosphor Light",
+  "author": "PolyTerm contributors",
+  "license": "MIT",
+  "description": "Warm 1980s fanfold-paper terminal palette for Phosphor Light, with crisp dark ribbon ink and retro ANSI colours.",
+  "colors": {
+    "foreground": "#1E261F",
+    "background": "#F5F0E4",
+    "cursor": "#1D7A42",
+    "selection": "#C9D8C5",
+    "ansi": [
+      "#1E261F", "#B52230", "#1D7A42", "#996300", "#2255A4", "#85349E", "#11747A", "#6E685C",
+      "#59544A", "#D43140", "#259652", "#B57800", "#2F6CC7", "#A245BF", "#169199", "#3B3831"
+    ]
+  }
+}

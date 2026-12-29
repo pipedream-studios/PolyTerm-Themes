@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "phosphor-dark",
+  "name": "Phosphor Dark",
+  "author": "PolyTerm contributors",
+  "license": "MIT",
+  "description": "1980s green-phosphor CRT terminal palette for Phosphor, with P39 green, P3 amber and EGA-inspired ANSI colours.",
+  "colors": {
+    "foreground": "#B8F2C4",
+    "background": "#0D140F",
+    "cursor": "#39E57B",
+    "selection": "#24452E",
+    "ansi": [
+      "#162119", "#E5555E", "#33CC66", "#E5A933", "#4E94E5", "#C86ED8", "#2EC4C4", "#A4CFAF",
+      "#4C6B54", "#FF757E", "#59F08A", "#FFCA5C", "#7AB8FF", "#E594F5", "#5EE8E8", "#DCFCE2"
+    ]
+  }
+}

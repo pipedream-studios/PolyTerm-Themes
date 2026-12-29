@@ -1,0 +1,226 @@
+{
+  "formatVersion": 1,
+  "id": "phosphor",
+  "name": "Phosphor",
+  "icons": {
+    "action.connection.new": {
+      "image": "icons/plus-box.svg"
+    },
+    "action.connection.connect": {
+      "image": "icons/plug-green.svg"
+    },
+    "action.connection.quick": {
+      "image": "icons/zap.svg"
+    },
+    "action.shell.new": {
+      "image": "icons/terminal.svg"
+    },
+    "action.sftp.toggle": {
+      "image": "icons/files.svg"
+    },
+    "action.recording.start": {
+      "image": "icons/record.svg"
+    },
+    "action.recording.stop": {
+      "image": "icons/stop.svg"
+    },
+    "action.recording.pause": {
+      "image": "icons/pause.svg"
+    },
+    "action.recording.resume": {
+      "image": "icons/play-green.svg"
+    },
+    "action.recording.toggle": {
+      "image": "icons/record.svg"
+    },
+    "action.macros.manage": {
+      "image": "icons/script.svg"
+    },
+    "action.macros.run": {
+      "image": "icons/play-amber.svg"
+    },
+    "action.folder.new": {
+      "image": "icons/folder-plus.svg"
+    },
+    "action.import.mremoteng": {
+      "image": "icons/inbox.svg"
+    },
+    "action.import.mobaxterm": {
+      "image": "icons/inbox.svg"
+    },
+    "action.theme.dark": {
+      "image": "icons/moon.svg"
+    },
+    "action.theme.light": {
+      "image": "icons/sun.svg"
+    },
+    "action.theme.system": {
+      "image": "icons/invert.svg"
+    },
+    "action.mcp.policyPrompt": {
+      "image": "icons/circle-question.svg"
+    },
+    "action.mcp.policyAllow": {
+      "image": "icons/checkbox-on.svg"
+    },
+    "action.mcp.policyDeny": {
+      "image": "icons/cancel.svg"
+    },
+    "action.mcp.rateLimit": {
+      "image": "icons/hourglass.svg"
+    },
+    "action.tree.toggle": {
+      "image": "icons/layout.svg"
+    },
+    "action.broadcast.toggle": {
+      "image": "icons/megaphone.svg"
+    },
+    "action.multiview.toggle": {
+      "image": "icons/grid-2x2-2.svg"
+    },
+    "action.tab.close": {
+      "image": "icons/close.svg"
+    },
+    "action.tab.moveLeft": {
+      "image": "icons/arrow-left-box.svg"
+    },
+    "action.tab.moveRight": {
+      "image": "icons/arrow-right-box.svg"
+    },
+    "action.tabGroup.moveLeft": {
+      "image": "icons/tabgroup-left.svg"
+    },
+    "action.tabGroup.moveRight": {
+      "image": "icons/tabgroup-right.svg"
+    },
+    "action.session.ctrlAltDelete": {
+      "image": "icons/keyboard.svg"
+    },
+    "action.session.detached": {
+      "image": "icons/clock.svg"
+    },
+    "action.session.keepEndedTabs": {
+      "image": "icons/bookmark.svg"
+    },
+    "action.palette.open": {
+      "image": "icons/search.svg"
+    },
+    "action.terminal.appearance": {
+      "image": "icons/colors-swatch.svg"
+    },
+    "action.toolbar.customise": {
+      "image": "icons/sliders-horizontal.svg"
+    },
+    "action.sftp.customiseToolbar": {
+      "image": "icons/sliders-horizontal.svg"
+    },
+    "action.terminal.copyOnSelect": {
+      "image": "icons/clipboard-note.svg"
+    },
+    "action.app.askBeforeQuitting": {
+      "image": "icons/hand.svg"
+    },
+    "action.vault.settings": {
+      "image": "icons/key.svg"
+    },
+    "action.vault.bitwardenLogin": {
+      "image": "icons/login.svg"
+    },
+    "action.help.logFolder": {
+      "image": "icons/file-text.svg"
+    },
+    "action.help.checkForUpdates": {
+      "image": "icons/cloud.svg"
+    },
+    "action.help.automaticUpdateChecks": {
+      "image": "icons/reload.svg"
+    },
+    "action.help.removeEveryoneCopy": {
+      "image": "icons/trash.svg"
+    },
+    "action.help.about": {
+      "image": "icons/circle-info.svg"
+    },
+    "action.app.exit": {
+      "image": "icons/logout.svg"
+    },
+    "protocol.ssh": {
+      "image": "icons/terminal.svg"
+    },
+    "protocol.rdp": {
+      "image": "icons/monitor.svg"
+    },
+    "protocol.vnc": {
+      "image": "icons/window-frame.svg"
+    },
+    "protocol.serial": {
+      "image": "icons/modem.svg"
+    },
+    "protocol.telnet": {
+      "image": "icons/server.svg"
+    },
+    "protocol.rlogin": {
+      "image": "icons/unlock-amber.svg"
+    },
+    "protocol.raw": {
+      "image": "icons/plug-violet.svg"
+    },
+    "protocol.http": {
+      "image": "icons/earth.svg"
+    },
+    "protocol.https": {
+      "image": "icons/shield-green.svg"
+    },
+    "protocol.local-shell": {
+      "image": "icons/computer.svg"
+    },
+    "tree.folder": {
+      "image": "icons/folder.svg"
+    },
+    "tree.adhoc": {
+      "image": "icons/usb.svg"
+    },
+    "sftp.folder": {
+      "image": "icons/folder.svg"
+    },
+    "sftp.file": {
+      "image": "icons/file.svg"
+    },
+    "vault.unlocked": {
+      "image": "icons/unlock-green.svg"
+    },
+    "vault.locked": {
+      "image": "icons/lock.svg"
+    },
+    "vault.problem": {
+      "image": "icons/warning-diamond.svg"
+    },
+    "action.sftp.up": {
+      "image": "icons/arrow-up-box.svg"
+    },
+    "action.sftp.refresh": {
+      "image": "icons/reload.svg"
+    },
+    "action.sftp.newFolder": {
+      "image": "icons/folder-plus.svg"
+    },
+    "action.sftp.edit": {
+      "image": "icons/pen-square.svg"
+    },
+    "action.sftp.rename": {
+      "image": "icons/text-cursor-input.svg"
+    },
+    "action.sftp.permissions": {
+      "image": "icons/shield-violet.svg"
+    },
+    "action.sftp.delete": {
+      "image": "icons/trash.svg"
+    },
+    "action.sftp.download": {
+      "image": "icons/download.svg"
+    },
+    "action.sftp.upload": {
+      "image": "icons/upload.svg"
+    }
+  }
+}
